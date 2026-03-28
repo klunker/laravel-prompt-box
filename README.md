@@ -7,7 +7,7 @@ A simple package that extends Laravel Prompts with a `box()` function to display
 Install the package via Composer:
 
 ```bash
-composer require klunker/laravel-box
+composer require klunker/laravel-prompt-box
 ```
 
 ## Usage
