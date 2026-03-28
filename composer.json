@@ -1,6 +1,8 @@
 {
     "name": "klunker/laravel-box-prompt",
     "description": "A bordered box display element for Laravel Prompts.",
+    "keywords": ["laravel", "prompts", "box", "display", "terminal"],
+    "homepage": "https://github.com/klunker/laravel-box-prompt",
     "type": "library",
     "license": "MIT",
     "authors": [
