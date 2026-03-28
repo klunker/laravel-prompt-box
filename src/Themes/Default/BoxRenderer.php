@@ -11,16 +11,19 @@ class BoxRenderer extends Renderer
     use DrawsBoxes;
 
     /**
-     * Render the box.
+     * Render the box with title, message, footer, and optional info.
+     *
+     * @param  Box  $box The box prompt instance
+     * @return $this
      */
-    public function __invoke(Box $box): string
+    public function __invoke(Box $box): self
     {
         $this->box(
-            $box->title,
-            $box->message,
-            $box->footer,
-            $box->color,
-            $box->info,
+            title: $box->title,
+            body: $box->message,
+            footer: $box->footer,
+            color: $box->color,
+            info: $box->info,
         );
 
         return $this;
